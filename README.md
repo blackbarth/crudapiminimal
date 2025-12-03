@@ -478,5 +478,3 @@ Ao longo do caminho, você aprendeu várias habilidades-chave:
 Como próximo passo em sua jornada, você pode explorar CancellationToken. É um padrão padrão em C# assíncrono moderno usado para construir aplicações mais robustas e resilientes. É passado através de chamadas de método para sinalizar que uma operação deve ser cancelada. Isso é crítico para tornar as aplicações responsivas e evitar vazamentos de recursos, especialmente se um usuário se afasta de uma página enquanto uma consulta de banco de dados de longa execução está sendo executada.
 
 Você agora tem uma base sólida. Continue experimentando, continue construindo e continue sua jornada de herói desenvolvedor!
-
-#API, #MinimalAPI
